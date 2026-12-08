@@ -1,0 +1,20 @@
+{
+  "name": "mpv_yt",
+  "package": "mpv-yt",
+  "version": "1.0.0",
+  "title": "مكتبة mpv_yt — مكتبة mpv_yt للغة APL للغة APL",
+  "description": "مكتبة mpv_yt للغة APL. كلمات عربية للغة APL تلف حزمة mpv_yt.",
+  "entry": "mpv_yt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mpv-yt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mpv_yt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mpv_yt"
+}
